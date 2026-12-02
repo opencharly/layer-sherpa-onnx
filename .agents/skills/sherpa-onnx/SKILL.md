@@ -56,7 +56,6 @@ cannot synthesise fails the plan instead of passing every check.
 
 ## Related Candies
 - `/charly-tools:whisper` -- speech-to-text counterpart
-- `/charly-tools:sag` -- ElevenLabs TTS alternative
 
 ## Related Commands
 - `/charly-core:shell` -- run sherpa-onnx CLI inside the container
