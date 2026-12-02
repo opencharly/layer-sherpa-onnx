@@ -69,6 +69,5 @@ synthesise fails the plan instead of passing every check.
 
 - Owning skill: `/charly-tools:sherpa-onnx`
 - Speech-to-text: `/charly-tools:whisper`
-- Alternative TTS: `/charly-tools:sag`
 - [`opencharly/charly`](https://github.com/opencharly/charly) — the charly CLI and image builder
 - [`opencharly/opencharly`](https://github.com/opencharly/opencharly) — the umbrella
