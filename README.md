@@ -62,7 +62,7 @@ synthesise fails the plan instead of passing every check.
 - `charly.yml` — the `sherpa-onnx:` candy entity (the `env:`, the
   `SHERPA_VERSION` var, the runtime + voice download steps, and the `check:`
   probes) and the embedded `sherpa-onnx-skill:` skill entity.
-- `.github/workflows/tag-on-merge.yml` — CalVer tag + `CHANGELOG/` on merge.
+- `.github/workflows/tag-on-merge.yml` — the CalVer tag at every merge commit.
 - `README.md` — this user overview.
 
 ## Related
